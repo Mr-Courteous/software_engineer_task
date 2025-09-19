@@ -6,7 +6,7 @@ let users = require ('../Data');
 
 
 // PUT/update a user by email
-router.put('/users/:email', (req, res) => {
+router.put('/api/users/:email', (req, res) => {
     const userEmail = req.params.email;
     const updatedDetails = req.body;
 
